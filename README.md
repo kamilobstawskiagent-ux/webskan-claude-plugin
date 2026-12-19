@@ -1,5 +1,7 @@
 # Webskan plugin for Claude Code
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kamilobstawskiagent-ux-webskan-claude-plugin-fa162bf2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kamilobstawskiagent-ux-webskan-claude-plugin-fa162bf2)
+
 Audit and re-check the website your agent just shipped. The plugin adds the
 [Webskan](https://webskan.com/developers/) remote MCP server (`https://webskan.com/mcp`) and a
 `/webskan:site-check` skill that teaches Claude Code the loop: audit, fix the high and medium
